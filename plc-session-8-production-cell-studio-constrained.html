@@ -97,6 +97,18 @@ body{background:radial-gradient(ellipse at 79% 0%,#e8efe5 0,transparent 42%),var
 
 .more-examples-link{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:11px;text-decoration:none;border:1px solid #cbdcc5;padding:7px 9px;border-radius:5px}.more-examples-link:hover{background:#e9f2e1}.more-examples-link .arrow-icon{width:9px;height:9px}.topbar .chapter-label{margin-left:auto}.topbar .text-button{margin-left:0}@media(max-width:1150px){.topbar .chapter-label{display:none}.topbar .text-button{margin-left:auto}}@media(max-width:600px){.topbar{gap:9px}.more-examples-link{font-size:9px;padding:5px 7px;gap:5px}.topbar .text-button{font-size:10px}.brand{font-size:12px}.brand svg{width:26px;height:26px}}
 
+
+.scenario-brief{margin:0 0 25px;padding:27px 28px;background:#fffefa;border:1px solid #c8d9c3;border-radius:12px;box-shadow:0 5px 20px #25462a04;scroll-margin-top:16px}
+.scenario-header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}.scenario-header .eyebrow{font-size:10px;letter-spacing:.1em;color:#52785d;margin-bottom:8px}.scenario-header h2{font-size:25px;line-height:1.35;letter-spacing:-.6px;color:#213e34;max-width:850px}.scenario-explore{display:flex;align-items:center;gap:9px;white-space:nowrap;flex-shrink:0;font-size:11px;background:#f1f7e9;border-color:#c4d9b8;color:#236747;padding:10px 12px}.scenario-explore .arrow-icon{width:9px;height:9px;transform:rotate(90deg)}
+.scenario-context{font-size:14px;line-height:1.85;color:#4a6155;max-width:1050px;margin-top:16px}.scenario-task{display:flex;align-items:baseline;gap:18px;border-block:1px solid #dce7d4;padding:15px 0;margin-top:20px}.scenario-task-label{font:600 10px/1.6 var(--mono);letter-spacing:.08em;color:#08765f;white-space:nowrap}.scenario-task p{font-size:14px;line-height:1.7;color:#284f3e}.scenario-custom-note{font-size:12px;line-height:1.8;background:#fff3d4;border:1px solid #e0c58c;border-radius:6px;padding:10px 13px;color:#725825;margin-top:13px}
+.scenario-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:35px;margin-top:23px}.scenario-subheading{font-size:13px;font-weight:650;letter-spacing:0;color:#315b44;margin-bottom:13px}.scenario-requirements>ol{list-style:none;padding:0;margin:0;counter-reset:requirement;display:grid;gap:16px}.scenario-requirements>ol>li{counter-increment:requirement;display:flex;gap:12px;align-items:flex-start}.scenario-requirements>ol>li::before{content:counter(requirement,decimal-leading-zero);font:500 10px/1 var(--mono);display:grid;place-items:center;flex:0 0 26px;width:26px;height:26px;border-radius:6px;border:1px solid #d1dfc7;background:#f0f6e8;color:#608054}.scenario-requirements h4{font-size:13px;line-height:1.6;margin:0 0 4px;color:#294a3a;font-weight:600}.scenario-requirements li p{font-size:13px;line-height:1.85;color:#4a6155;margin:0}.scenario-conditions{margin-top:22px;border-top:1px solid #e1e9db;padding-top:16px}.scenario-conditions .scenario-subheading{margin-bottom:8px}.scenario-conditions ul{padding-inline-start:18px;margin:0;display:grid;gap:6px}.scenario-conditions li{font-size:12px;line-height:1.8;color:#52684f}
+.scenario-givens{background:#f5f8ee;border:1px solid #dbe5d2;border-radius:9px;padding:18px 20px;align-self:start;min-width:0}.scenario-signals+.scenario-signals,.scenario-timing{margin-top:19px;padding-top:17px;border-top:1px solid #dae5cf}.scenario-signal-list{margin:0;display:grid;gap:9px}.scenario-signal-list>div{display:grid;grid-template-columns:minmax(75px,110px) minmax(0,1fr);gap:10px;align-items:baseline}.scenario-signal-list dt{font:600 10px/1.8 var(--mono);color:#2c6e4c;overflow-wrap:anywhere;min-width:0}.scenario-signal-list dd{margin:0;font-size:12px;line-height:1.7;color:#4f6655;min-width:0}.scenario-timing>ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.scenario-timing li{background:#fffef8;border:1px solid #d6e2ca;border-radius:6px;padding:10px;min-width:0}.scenario-timing li>div{display:flex;justify-content:space-between;align-items:center;gap:8px}.scenario-timing code{font-size:10px;color:#50734f;overflow-wrap:anywhere}.scenario-timing strong{font:500 15px var(--mono);white-space:nowrap;color:#176b51}.scenario-timing li>span{display:block;font-size:11px;line-height:1.6;color:#62765b;margin-top:6px}.scenario-no-timer{font-size:12px;line-height:1.8;color:#4f6655}
+.scenario-extension{margin-top:22px;background:#f1f6e9;border:1px solid #d4e2c9;border-left:3px solid #5b9270;border-radius:6px;padding:17px 19px}.scenario-extension>.eyebrow{font-size:9px;letter-spacing:.08em;margin-bottom:7px}.scenario-extension h3{font-size:16px;line-height:1.5;color:#315e44;margin:0 0 7px}.scenario-extension>p:not(.eyebrow),.scenario-extension li{font-size:12px;line-height:1.85;color:#4a6352}.scenario-extension ul{margin:9px 0 0;padding-inline-start:18px;display:grid;gap:5px}
+.scenario-checks{border-top:1px solid #dde7d4;margin-top:25px;padding-top:19px}.scenario-check-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.scenario-check{background:#f9fbf4;border:1px solid #e0e8d8;border-radius:7px;padding:14px 15px;position:relative;min-width:0}.scenario-check-index{font:10px var(--mono);color:#7b9370;display:block;margin-bottom:6px}.scenario-check h4{font-size:12px;line-height:1.6;color:#2e5841;margin:0 0 7px}.scenario-check p{font-size:12px;line-height:1.8;color:#4a6155;overflow-wrap:anywhere}.scenario-check p+p{margin-top:6px}.scenario-check b{font-weight:600;color:#42634a}
+@media(max-width:1050px){.scenario-layout{gap:24px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.scenario-signal-list>div{grid-template-columns:minmax(70px,90px) minmax(0,1fr)}.scenario-givens{padding:16px}.scenario-header h2{font-size:23px}.scenario-check-grid{gap:9px}.scenario-check{padding:12px}}
+@media(max-width:760px){.scenario-layout{grid-template-columns:1fr;gap:22px}.scenario-header{gap:15px}.scenario-header h2{font-size:22px}.scenario-explore{font-size:10px;padding:9px}.scenario-check-grid{grid-template-columns:1fr}.scenario-givens{display:grid;grid-template-columns:1fr 1fr;gap:18px}.scenario-signals+.scenario-signals{margin-top:0;padding-top:0;border-top:0}.scenario-timing{grid-column:1/-1;margin-top:0}.scenario-timing>ul{grid-template-columns:repeat(4,minmax(0,1fr))}.scenario-signal-list>div{grid-template-columns:1fr;gap:1px}.scenario-check{padding:13px 15px}.scenario-check-index{float:right;margin-left:10px}}
+@media(max-width:520px){.scenario-brief{padding:20px 17px;margin-bottom:20px;border-radius:9px}.scenario-header{flex-direction:column;gap:12px}.scenario-header .eyebrow{font-size:9px;line-height:1.7}.scenario-header h2{font-size:22px;letter-spacing:-.3px}.scenario-explore{font-size:11px;padding:9px 11px}.scenario-context{font-size:13px;line-height:1.9;margin-top:16px}.scenario-task{display:block;padding:13px 0;margin-top:17px}.scenario-task-label{display:block;margin-bottom:6px;font-size:9px}.scenario-task p{font-size:13px}.scenario-layout{margin-top:19px;gap:20px}.scenario-requirements>ol{gap:16px}.scenario-requirements>ol>li{gap:9px}.scenario-requirements h4{font-size:13px}.scenario-requirements li p{font-size:12px;line-height:1.9}.scenario-givens{display:block;padding:16px}.scenario-signals+.scenario-signals,.scenario-timing{border-top:1px solid #dae5cf;padding-top:15px;margin-top:16px}.scenario-signal-list>div{grid-template-columns:85px minmax(0,1fr);gap:8px}.scenario-signal-list dt{font-size:10px}.scenario-signal-list dd{font-size:12px}.scenario-timing>ul{grid-template-columns:repeat(2,minmax(0,1fr))}.scenario-extension{padding:15px;border-left-width:3px}.scenario-extension h3{font-size:15px}.scenario-checks{padding-top:17px;margin-top:20px}.scenario-checks>.scenario-subheading{line-height:1.6}.scenario-custom-note{font-size:11px}}
+
 </style>
 </head>
 <body>
@@ -116,6 +128,7 @@ body{background:radial-gradient(ellipse at 79% 0%,#e8efe5 0,transparent 42%),var
   </section>
 
   <div class="mode-bar"><div class="mode-switch" role="group" aria-label="Control strategy"><button id="simpleMode" data-mode="simple" aria-pressed="true"><span>01</span> Simple <small>Eight rungs</small></button><button id="advancedMode" data-mode="advanced" aria-pressed="false"><span>02</span> Advanced <small>Stage memory</small></button></div><div class="mode-context"><p id="modeCaption">One timed cycle, with SN held ON.</p><button type="button" class="help-trigger" data-help="modes" aria-label="Help: Control strategies">?</button></div></div>
+  <section id="scenarioBrief" class="scenario-brief" aria-label="Educational scenario"></section>
   <div class="program-toolbar"><div><b id="programBadge">Reference program</b><span id="programSaved">Edit conditions, instructions and timer presets</span></div><div class="program-tools"><button type="button" class="help-trigger" data-help="editor" aria-label="Help: Program editor">?</button><button id="editProgramBtn" class="edit-program-button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 14l9-9 3 3-9 9H3Zm8-8 3 3M13 4l1-1q1-1 2 0l1 1q1 1 0 2l-1 1"/></svg>Edit program</button></div></div>
   <section id="workbench" class="workspace" aria-label="Production cell simulator">
     <div class="machine-card panel">
@@ -1311,6 +1324,253 @@ body{background:radial-gradient(ellipse at 79% 0%,#e8efe5 0,transparent 42%),var
 
 </script>
 <script>
+(function (global) {
+  'use strict';
+  global.PLCScenarios = {
+    conveyor: {
+      id: 'conveyor',
+      title: 'Control a hand-off between two conveyors',
+      context: 'A production line uses Conveyor 1 to feed parts onto Conveyor 2. Parts must not be fed forward when the receiving zone is full, and an obstruction upstream must stop the incoming flow without unnecessarily stopping the downstream conveyor. The operator enables the line with a maintained switch. Two sensors report the blocked conditions, and one warning lamp must tell the operator when either condition is preventing normal flow.',
+      task: 'Design the three output rungs that coordinate the two motors and indicate a blocked zone.',
+      requirements: [
+        { title: 'Permit the downstream conveyor', body: 'Run M2 while ST is ON and the receiving zone is not full. B_FULL must stop M2.' },
+        { title: 'Interlock the upstream conveyor', body: 'Run M1 only while ST is ON, M2 is commanded ON, and A_BLOCKED is OFF. Evaluate the downstream command before the upstream decision.' },
+        { title: 'Indicate either obstruction', body: 'Turn WARN ON while the system is enabled and either B_FULL or A_BLOCKED is ON. Clear it when both zones are clear.' },
+        { title: 'Respond to disable and clearance', body: 'ST OFF must turn both motors and the warning lamp OFF. With ST still ON, clearing a blocking sensor immediately restores the permitted commands.' }
+      ],
+      inputs: [
+        { tag: 'ST', meaning: 'Maintained line-enable switch; ON permits operation.' },
+        { tag: 'B_FULL', meaning: 'ON when Conveyor 2 cannot accept another part.' },
+        { tag: 'A_BLOCKED', meaning: 'ON when the upstream area is obstructed.' }
+      ],
+      outputs: [
+        { tag: 'M2', meaning: 'Motor command for downstream Conveyor 2.' },
+        { tag: 'M1', meaning: 'Motor command for upstream Conveyor 1.' },
+        { tag: 'WARN', meaning: 'Lamp indicating either blocked zone while enabled.' }
+      ],
+      timers: [],
+      assumptions: [
+        'This exercise uses ordinary coils and logical contacts; no timer or stored stage is required.',
+        'M2 is a motor command used as a permissive, not proof that the motor is physically running. The animation illustrates flow; it does not track a queue of parts.'
+      ],
+      checks: [
+        { label: 'Clear line', given: 'ST ON; B_FULL and A_BLOCKED OFF.', expected: 'M2 and M1 ON; WARN OFF.' },
+        { label: 'Upstream obstruction', given: 'ST and A_BLOCKED ON; B_FULL OFF.', expected: 'M1 OFF; M2 and WARN ON.' },
+        { label: 'Receiving zone full', given: 'ST and B_FULL ON, with either value of A_BLOCKED.', expected: 'Both motors OFF; WARN ON.' }
+      ]
+    },
+    filling: {
+      id: 'filling',
+      title: 'Fill one bottle, with a maximum filling time',
+      context: 'A bottle is held beneath a filling nozzle. A presence sensor confirms that it is in place, and a level sensor reports when the required amount of liquid has been reached. The valve should close at that level. If the level is still missing after six seconds, filling must stop anyway and indicate a timeout. The operator needs separate indications for a successfully filled bottle and a filling attempt that reached the time limit.',
+      task: 'Design a valve command and two result indications using the bottle sensor, level sensor and one non-retentive TON timer.',
+      requirements: [
+        { title: 'Start only with a bottle', body: 'With ST ON, BTL ON and FULL OFF, start T1 and open VALVE until the timer is done.' },
+        { title: 'Stop at the target level', body: 'If FULL turns ON before six seconds, close VALVE, reset T1 and turn FULL_LAMP ON while ST and BTL remain ON.' },
+        { title: 'Stop at the time limit', body: 'If six seconds elapse with FULL still OFF, close VALVE and turn TIMEOUT ON. Keep the timer enabled by the filling condition so closing the valve does not restart filling.' },
+        { title: 'Hold the result, then rearm', body: 'The timeout must remain active while ST and BTL are ON and FULL is OFF. Removing the bottle or switching ST OFF resets T1 and turns all outputs OFF.' }
+      ],
+      inputs: [
+        { tag: 'ST', meaning: 'Maintained filling-station enable.' },
+        { tag: 'BTL', meaning: 'ON while a bottle is present at the nozzle.' },
+        { tag: 'FULL', meaning: 'ON when the required liquid level is reached.' }
+      ],
+      outputs: [
+        { tag: 'VALVE', meaning: 'Command to open the liquid inlet valve.' },
+        { tag: 'TIMEOUT', meaning: 'Lamp for a low-level filling attempt that reached the time limit.' },
+        { tag: 'FULL_LAMP', meaning: 'Lamp indicating the target level in the present bottle.' }
+      ],
+      timers: [
+        { tag: 'T1', seconds: 6, purpose: 'Maximum uninterrupted filling interval while the target level is missing.' }
+      ],
+      assumptions: [
+        'BTL remains ON while the bottle is held. Once the target is reached, FULL remains ON until the bottle is removed.',
+        'TIMEOUT is not a separately latched fault: it clears when its enabling condition disappears, including when FULL turns ON. The illustrated flow rate is a demo assumption, not part of the PLC specification.'
+      ],
+      checks: [
+        { label: 'Successful fill', given: 'ST and BTL ON; FULL becomes ON after four seconds.', expected: 'VALVE OFF; FULL_LAMP ON; T1 reset and TIMEOUT OFF.' },
+        { label: 'Time limit reached', given: 'ST and BTL remain ON; FULL stays OFF for six seconds.', expected: 'VALVE OFF; TIMEOUT and T1.Q stay ON until the filling condition changes.' },
+        { label: 'Bottle removed', given: 'BTL turns OFF during filling or after a result.', expected: 'VALVE and both lamps OFF; T1 resets for another bottle.' }
+      ]
+    },
+    washing: {
+      id: 'washing',
+      title: 'Wash a held part, then dry it with air',
+      context: 'A part is placed in a cleaning chamber and remains on its fixture throughout the operation. With the station enabled, the part must receive four seconds of washing followed by three seconds of air drying. The pump and blower must not run together. After drying, a completion lamp tells the operator to remove the part. Removing it must prepare the same circuit for the next part, without an automatic transfer or a stored queue.',
+      task: 'Design the wash, dry and completion commands using the maintained part-presence signal and two non-retentive TON timers.',
+      requirements: [
+        { title: 'Wash for four seconds', body: 'When ST and PART are ON, enable TW and run WASH_PUMP until TW is done. Keep BLOWER and DONE_LAMP OFF during washing.' },
+        { title: 'Hand over to air drying', body: 'When TW finishes, stop WASH_PUMP, enable TD and run BLOWER for three seconds. Keep TW enabled so its done bit remains available throughout drying.' },
+        { title: 'Hold a completed result', body: 'When TD finishes, turn BLOWER OFF and DONE_LAMP ON. Both devices must remain OFF while the completed part is still present.' },
+        { title: 'Reset on removal or disable', body: 'PART OFF or ST OFF must reset both timers and turn all outputs OFF. Re-enabling ST with PART still ON begins a new wash; it does not resume drying.' }
+      ],
+      inputs: [
+        { tag: 'ST', meaning: 'Maintained wash-station enable.' },
+        { tag: 'PART', meaning: 'ON while the part remains inside the chamber.' }
+      ],
+      outputs: [
+        { tag: 'WASH_PUMP', meaning: 'Command for the washing pump and spray.' },
+        { tag: 'BLOWER', meaning: 'Command for the drying air blower.' },
+        { tag: 'DONE_LAMP', meaning: 'Completion indication after the drying interval.' }
+      ],
+      timers: [
+        { tag: 'TW', seconds: 4, purpose: 'Washing interval.' },
+        { tag: 'TD', seconds: 3, purpose: 'Air-drying interval after washing.' }
+      ],
+      assumptions: [
+        'PART stays ON for the entire nominal seven-second operation. No stored stage bit is needed under that condition.',
+        'In the reference order, each timer is evaluated before its dependent output. The wash and dry commands are mutually exclusive.'
+      ],
+      checks: [
+        { label: 'Washing', given: 'ST and PART ON; less than four seconds have elapsed.', expected: 'WASH_PUMP ON; BLOWER and DONE_LAMP OFF.' },
+        { label: 'Drying and completion', given: 'Four seconds of wash finish, then three seconds of drying finish.', expected: 'Pump OFF and blower ON during drying; then both OFF and DONE_LAMP ON.' },
+        { label: 'Disable during drying', given: 'ST goes OFF, then ON again while PART remains ON.', expected: 'Timers and outputs reset on disable; a fresh four-second wash begins on re-enable.' }
+      ]
+    },
+    simple: {
+      id: 'simple',
+      title: 'Process one part through a timed production cell',
+      context: 'An incoming conveyor brings a raw part to a positioning gate. Once detected, the part must be positioned for two seconds, loaded into a CNC machine by a robot for five seconds, machined for ten seconds, and unloaded onto the outgoing conveyor for three seconds. This first exercise uses a maintained part sensor and permits the gate to remain commanded throughout the cycle, so ordinary coils and timers can coordinate the four operations.',
+      task: 'Build the eight-rung controller that performs positioning, loading, machining and unloading in the required order under the stated sensor and gate assumptions.',
+      requirements: [
+        { title: 'Detect and position', body: 'With ST and SN ON, command GT and time the two-second positioning interval. Do not start robot loading before positioning is complete.' },
+        { title: 'Load, then machine', body: 'After positioning, command RL for five seconds. When loading finishes, command CNS for ten seconds. Each completed timer must permit the next operation.' },
+        { title: 'Unload, then hold', body: 'After machining, command RU for three seconds. At completion, RL, CNS and RU are OFF; GT and the timer-done bits remain ON while ST and SN stay ON.' },
+        { title: 'Interrupt and rearm', body: 'If ST or SN goes OFF, clear the gate and action commands and reset the non-retentive timers. Restoring both conditions starts again from positioning, not from the interrupted operation.' }
+      ],
+      inputs: [
+        { tag: 'ST', meaning: 'Maintained production-cell enable.' },
+        { tag: 'SN', meaning: 'Part-detection input, held ON through this entire exercise.' }
+      ],
+      outputs: [
+        { tag: 'GT', meaning: 'Positioning-gate command; allowed to stay ON throughout the cycle.' },
+        { tag: 'RL', meaning: 'Robot command to load the CNC machine.' },
+        { tag: 'CNS', meaning: 'CNC machining command.' },
+        { tag: 'RU', meaning: 'Robot command to unload the finished part.' }
+      ],
+      timers: [
+        { tag: 'TRO', seconds: 2, purpose: 'Position the detected part.' },
+        { tag: 'TRL', seconds: 5, purpose: 'Load the CNC after positioning.' },
+        { tag: 'TRCNC', seconds: 10, purpose: 'Machine the loaded part.' },
+        { tag: 'TRU', seconds: 3, purpose: 'Unload the finished part.' }
+      ],
+      assumptions: [
+        'SN stays ON even after pickup, and GT may remain ON without obstructing the robot. If either assumption cannot hold, use the advanced scenario.',
+        'The nominal process time is 20 seconds, excluding conveyor travel. Fixed times stand in for operation-complete feedback; the displayed rung order can add scan offsets and one-scan overlaps between adjacent action commands.',
+        'Conveyor motor commands M1 and M2 are outside this eight-rung task. The conveyor drawing does not add motor-control requirements.'
+      ],
+      checks: [
+        { label: 'Correct order', given: 'ST and SN remain ON from detection through unloading.', expected: 'Position 2 s, load 5 s, machine 10 s, unload 3 s, allowing scan-boundary offsets.' },
+        { label: 'Finished part, held sensor', given: 'The unloading interval has finished; ST and SN remain ON.', expected: 'RL, CNS and RU OFF; GT and done bits remain ON. No repeated timed cycle starts.' },
+        { label: 'Sensor lost during loading', given: 'SN goes OFF before loading finishes.', expected: 'The sequence is interrupted and timers reset. Restoring SN restarts from positioning.' }
+      ]
+    },
+    advanced: {
+      id: 'advanced',
+      title: 'Remember the operation after the part leaves its sensor',
+      context: 'The same conveyor, gate, robot and CNC must process one part through positioning, loading, machining and unloading. This time the gate must release after positioning, and the part sensor may turn OFF when the robot picks up the part. The controller must remember which operation is active instead of depending on those physical signals for the whole cycle. A held sensor must identify one arrival only, and disabling the cell must cancel unfinished work.',
+      task: 'Design a controller with one stored active stage, timed stage transitions and ordinary output coils, then add the second-part waiting rules below.',
+      requirements: [
+        { title: 'Accept one new arrival', body: 'Start only when ST is ON, the cell is idle and SN makes a fresh OFF-to-ON transition. Track SN even while disabled; re-enabling ST with SN already ON must not create another arrival.' },
+        { title: 'Store and advance the stage', body: 'Position for 2 s, load for 5 s, machine for 10 s and unload for 3 s. Transfer the active stage at each timer completion; keep only one stage active.' },
+        { title: 'Separate commands from memory', body: 'GT is ON only during positioning, RL only during loading, CNS only during machining and RU only during unloading. Clearing SN after pickup must not erase the active stage.' },
+        { title: 'Finish once, then wait', body: 'After unloading, clear the final stage and all four operation commands. A held SN must not start another cycle; the sensor must clear and detect a fresh arrival while enabled and idle.' },
+        { title: 'Cancel on disable', body: 'ST OFF must clear every stage, reset the timers and turn the operation commands OFF. Re-enabling is not resume: the abandoned cycle requires a fresh part-detection edge to start again.' }
+      ],
+      inputs: [
+        { tag: 'ST', meaning: 'Maintained enable; OFF cancels the current cycle.' },
+        { tag: 'SN', meaning: 'Part sensor; a fresh rising edge identifies an arrival.' }
+      ],
+      outputs: [
+        { tag: 'GT', meaning: 'Gate command during positioning only.' },
+        { tag: 'RL', meaning: 'Robot-loading command during the loading stage.' },
+        { tag: 'CNS', meaning: 'CNC command during the machining stage.' },
+        { tag: 'RU', meaning: 'Robot-unloading command during the unloading stage.' },
+        { tag: 'M1', meaning: 'Incoming conveyor command, subject to the waiting-part rule.' },
+        { tag: 'M2', meaning: 'Outgoing conveyor command during unloading.' }
+      ],
+      timers: [
+        { tag: 'TRO', seconds: 2, purpose: 'Active positioning stage.' },
+        { tag: 'TRL', seconds: 5, purpose: 'Active loading stage.' },
+        { tag: 'TRCNC', seconds: 10, purpose: 'Active machining stage.' },
+        { tag: 'TRU', seconds: 3, purpose: 'Active unloading stage.' }
+      ],
+      assumptions: [
+        'The four timed operations take a nominal 20 seconds, excluding conveyor travel. Timers execute before stage transitions, so scan offsets may extend the observed cycle.',
+        'Use STEP_POS, STEP_LOAD, STEP_CNC and STEP_UNLOAD to record the active operation. Each stage owns its timer; a physical output command does not serve as the stored stage.',
+        'After the first part leaves the sensor, SN must clear before it can distinguish a second arrival. The model has no automatic queue or bypass transfer.'
+      ],
+      checks: [
+        { label: 'Sensor clears on pickup', given: 'Loading has started and SN turns OFF.', expected: 'GT is OFF, but RL and the loading timer continue through the stored loading stage.' },
+        { label: 'Stop during machining', given: 'ST turns OFF while the CNC is running, then returns ON with SN still held.', expected: 'All stages and operation commands clear. No resumed or new cycle starts without a fresh SN edge.' },
+        { label: 'A second part arrives', given: 'The first part has cleared SN; a second arrival is detected while machining is active.', expected: 'The second part waits at the infeed, M1 is OFF, and BYPASS_REQUEST appears for one scan only.' }
+      ],
+      extension: {
+        title: 'Extension scenario: a second part arrives while the cell is busy',
+        body: 'While the first part is being processed, another part reaches the incoming sensor. Keep it from being fed into the occupied cell. The same sensor can detect this arrival only after the first part has cleared it. A request to bypass machining may be indicated, but no bypass actuator or route is provided in this exercise.',
+        requirements: [
+          'With ST ON, stop M1 whenever SN detects a part and any production stage is active. Otherwise permit M1; command M2 only during the unloading stage.',
+          'A fresh arrival during the CNC stage produces a one-scan BYPASS_REQUEST indication. It does not move the waiting part or reserve an automatic next cycle.',
+          'When the current cycle ends, the infeed hold releases. To start the waiting part deliberately, clear SN and detect it again while ST is ON and the cell is idle.'
+        ]
+      }
+    }
+  };
+})(window);
+
+</script>
+<script>
+(function(global){
+  'use strict';
+  let active=null;
+  const el=(tag,className,text)=>{const n=document.createElement(tag);if(className)n.className=className;if(text!==undefined)n.textContent=text;return n;};
+  const $=id=>document.getElementById(id);
+  function heading(text){return el('h3','scenario-subheading',text);}
+  function signals(items,id,title){
+    const box=el('section','scenario-signals');box.append(heading(title));
+    const list=el('dl','scenario-signal-list');list.id=id;
+    for(const item of items){const pair=el('div');pair.append(el('dt','',item.tag),el('dd','',item.meaning));list.append(pair);}
+    box.append(list);return box;
+  }
+  function render(id,modified=false){
+    const host=$('scenarioBrief'),data=global.PLCScenarios[id];
+    if(!host||!data)return;
+    if(active===id){$('scenarioCustomNote').hidden=!modified;return;}
+    active=id;host.dataset.scenario=id;host.setAttribute('aria-labelledby','scenarioTitle');host.lang='en';
+    const header=el('header','scenario-header'),titles=el('div');
+    titles.append(el('p','eyebrow','THE SCENARIO · PROBLEM STATEMENT'));
+    const title=el('h2','',data.title);title.id='scenarioTitle';titles.append(title);
+    const jump=el('button','scenario-explore','Explore the simulation');jump.type='button';jump.id='scenarioExplore';
+    const arrow=el('span','arrow-icon');arrow.setAttribute('aria-hidden','true');jump.append(arrow);
+    jump.addEventListener('click',()=>{const workbench=$('workbench');workbench.setAttribute('tabindex','-1');workbench.focus({preventScroll:true});workbench.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});
+    header.append(titles,jump);
+    const context=el('p','scenario-context',data.context);context.id='scenarioContext';
+    const task=el('div','scenario-task');task.append(el('span','scenario-task-label','YOUR TASK'),el('p','',data.task));
+    const custom=el('p','scenario-custom-note','These are the reference requirements for this exercise. Your edited program is active; use the live ladder and outputs to check whether it still meets this brief.');custom.id='scenarioCustomNote';custom.hidden=!modified;
+    const layout=el('div','scenario-layout'),requirements=el('section','scenario-requirements');requirements.append(heading('Required behavior'));
+    const list=el('ol');list.id='scenarioRequirements';
+    for(const item of data.requirements){const li=el('li'),body=el('div');body.append(el('h4','',item.title),el('p','',item.body));li.append(body);list.append(li);}
+    requirements.append(list);
+    if(data.assumptions.length){const conditions=el('div','scenario-conditions');conditions.append(heading('Conditions for this exercise'));const ul=el('ul');for(const text of data.assumptions)ul.append(el('li','',text));conditions.append(ul);requirements.append(conditions);}
+    const givens=el('aside','scenario-givens');givens.setAttribute('aria-label','Given signals and timing');
+    givens.append(signals(data.inputs,'scenarioInputs','Inputs'),signals(data.outputs,'scenarioOutputs','Outputs'));
+    const timing=el('section','scenario-timing');timing.append(heading('Required intervals'));
+    const timers=el('ul');timers.id='scenarioTimers';
+    for(const timer of data.timers){const li=el('li'),top=el('div');top.append(el('code','',timer.tag),el('strong','',`${timer.seconds} s`));li.append(top,el('span','',timer.purpose));timers.append(li);}
+    if(!data.timers.length)timing.append(el('p','scenario-no-timer','No timed interval: the conveyor commands respond to the input conditions.'));
+    timing.append(timers);givens.append(timing);layout.append(requirements,givens);
+    const extension=el('section','scenario-extension');extension.id='scenarioExtension';extension.hidden=!data.extension;
+    if(data.extension){extension.append(el('p','eyebrow','EXTENSION · ANOTHER PART ARRIVES'),el('h3','',data.extension.title),el('p','',data.extension.body));const ul=el('ul');for(const text of data.extension.requirements)ul.append(el('li','',text));extension.append(ul);}
+    const checks=el('section','scenario-checks');checks.id='scenarioChecks';checks.append(heading('Check your solution against these situations'));
+    const cards=el('div','scenario-check-grid');
+    data.checks.forEach((check,i)=>{const card=el('article','scenario-check');card.append(el('span','scenario-check-index',`0${i+1}`),el('h4','',check.label));const given=el('p'),expected=el('p');given.append(el('b','','Given: '),document.createTextNode(check.given));expected.append(el('b','','Expected: '),document.createTextNode(check.expected));card.append(given,expected);cards.append(card);});
+    checks.append(cards);host.replaceChildren(header,context,task,custom,layout,extension,checks);
+  }
+  global.ScenarioBrief={render};
+})(window);
+
+</script>
+<script>
 (function () {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -1614,6 +1874,7 @@ body{background:radial-gradient(ellipse at 79% 0%,#e8efe5 0,transparent 42%),var
     } else { $('rungId').textContent='NO RUNGS IN THIS SECTION';$('rungDetail').textContent='Choose All or add a rung in the program editor.'; }
   }
   function render(force=false) {
+    ScenarioBrief.render(model.mode, model.programModified);
     visual.paused=!running;visual.reducedMotion=reducedMotion.matches;
     visual.logicConflict=Boolean(model.programModified && model.diagnostics?.length);
     CellScene.render(model,visual);
